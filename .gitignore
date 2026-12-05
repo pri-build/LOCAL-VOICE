@@ -1,0 +1,9 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+local_voice.db
+uploads/*
+!uploads/.gitkeep
+.streamlit/secrets.toml
