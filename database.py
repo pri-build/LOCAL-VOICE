@@ -1,5 +1,3 @@
-"""SQLite database functions for LOCAL VOICE will be added here."""
-
 
 import sqlite3
 
@@ -24,9 +22,18 @@ def create_table():
             location TEXT NOT NULL,
             image TEXT,
             status TEXT DEFAULT 'Pending',
-            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+            admin_remarks TEXT
         )
     """)
+
+    cursor.execute("PRAGMA table_info(complaints)")
+    columns = [column[1] for column in cursor.fetchall()]
+
+    if "admin_remarks" not in columns:
+        cursor.execute(
+            "ALTER TABLE complaints ADD COLUMN admin_remarks TEXT"
+        )
 
     conn.commit()
     conn.close()
@@ -64,6 +71,19 @@ def update_status(complaint_id, status):
     cursor.execute(
         "UPDATE complaints SET status = ? WHERE id = ?",
         (status, complaint_id)
+    )
+
+    conn.commit()
+    conn.close()
+
+
+def update_remarks(complaint_id, remarks):
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    cursor.execute(
+        "UPDATE complaints SET admin_remarks = ? WHERE id = ?",
+        (remarks, complaint_id)
     )
 
     conn.commit()

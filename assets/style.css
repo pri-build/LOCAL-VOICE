@@ -1,0 +1,113 @@
+
+/* LOCAL VOICE - TEAL & EMERALD THEME */
+
+.stApp {
+    background: #101820;
+    color: #F4F7F6;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #17252D;
+    border-right: 1px solid #29434A;
+}
+
+[data-testid="stSidebar"] * {
+    color: #E5F5F1;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #F4F7F6 !important;
+    font-weight: 700 !important;
+}
+
+p, label {
+    color: #CBDDD8;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #00695C, #00BFA6, #10B981);
+    padding: 55px 30px;
+    border-radius: 22px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 12px 35px rgba(0,191,166,0.18);
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: white !important;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #E0FFF7 !important;
+}
+
+/* Metrics */
+[data-testid="stMetric"] {
+    background: #1B3038;
+    border: 1px solid #31534F;
+    padding: 22px;
+    border-radius: 16px;
+}
+
+[data-testid="stMetricValue"] {
+    color: #34D399 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #D1E7E0 !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background: #00A98F;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 24px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    background: #008F78;
+    color: white;
+    border: 1px solid #34D399;
+}
+
+/* Input Fields */
+.stTextInput input,
+.stTextArea textarea {
+    background: #1B3038;
+    color: white;
+    border-radius: 9px;
+    border: 1px solid #31534F;
+}
+
+/* Select Boxes */
+.stSelectbox div[data-baseweb="select"] {
+    background: #1B3038;
+    color: white;
+}
+
+/* Forms and Cards */
+[data-testid="stForm"],
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #17252D;
+    border: 1px solid #31534F;
+    border-radius: 16px;
+}
+
+/* Divider */
+hr {
+    border-color: #31534F;
+}
+
+/* Success Messages */
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
